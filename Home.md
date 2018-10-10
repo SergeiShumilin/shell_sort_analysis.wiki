@@ -1,3 +1,13 @@
 # Content of the project
-* `speedup_graphs.py` : plots graphs of Shell alg. vectorization efficiency with diff. sequences comparing them
-![](https://github.com/SergeiShumilin/shell_sort_analysis/blob/master/Figure_1-1.png)
+
+### finalBOOM.py
+![](https://github.com/SergeiShumilin/shell_sort_analysis/blob/master/examples/finalBOOM.png)
+
+### new_shell_sort_analysis.py
+![](https://github.com/SergeiShumilin/shell_sort_analysis/blob/master/examples/shell_sort_gists.png)
+
+### speedup_graphs.py
+![](https://github.com/SergeiShumilin/shell_sort_analysis/blob/master/examples/speedup_graphs.png)
+
+### vmk_conf.py
+![](https://github.com/SergeiShumilin/shell_sort_analysis/blob/master/examples/vmk_conf.png)
